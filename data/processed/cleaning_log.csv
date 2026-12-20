@@ -1,0 +1,5 @@
+step,rows,proposals,units
+Table from stage 1,841498,398,2136
+Drop Zurich and Winterthur counting circles,838414,398,2120
+Drop Swiss-abroad and postal-vote units,835909,398,2105
+Drop deciding questions,827495,394,2105
