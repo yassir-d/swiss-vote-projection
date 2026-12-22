@@ -16,6 +16,7 @@ From the project folder:
 |---|---|---|---|
 | 1. Get the data | `python code/01_get_data.py` | `data/raw/` (the vote files, about 370 MB, not in Git) and `data/processed/votes_municipal_long.csv.gz` | about 5 min the first time |
 | 2. Clean the data | `python code/02_clean_data.py` | `data/processed/votes_clean.csv.gz` and `data/processed/cleaning_log.csv` | about 15 s |
+| 3. Structure of past votes | open `code/03_pca.ipynb`, click Run All | `figures/pca_variance.png`, `figures/pca_map.png` | about 10 s |
 
 Later stages are added as they are built.
 
