@@ -15,7 +15,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 def load_votes():
     """The clean table from stage 2: one row per proposal and municipality."""
-    return pd.read_csv(ROOT / "data" / "processed" / "votes_municipal_long.csv.gz",
+    return pd.read_csv(ROOT / "data" / "processed" / "votes_clean.csv.gz",
                         parse_dates=["vote_date"])
     
 def vote_matrix(votes, municipalities):    
