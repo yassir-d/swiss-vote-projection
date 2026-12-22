@@ -34,4 +34,4 @@ def pca_scores(matrix, n_components):
     pca = PCA(n_components=n_components)
     scores = pca.fit_transform(matrix)
     names = [f"PC{i + 1}"for i in range(pca.n_components_)]
-    return pd.DataFrame(scores, index=matrix.index, columns.names), pca
+    return pd.DataFrame(scores, index=matrix.index, columns=names), pca
