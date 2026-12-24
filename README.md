@@ -18,6 +18,9 @@ From the project folder:
 | 2. Clean the data | `python code/02_clean_data.py` | `data/processed/votes_clean.csv.gz` and `data/processed/cleaning_log.csv` | about 15 s |
 | 3. Structure of past votes | open `code/03_pca.ipynb`, click Run All | `figures/pca_variance.png`, `figures/pca_map.png` | about 10 s |
 
+| 4. Projections | open `code/04_projection.ipynb`, click Run All | `data/processed/projection.csv`, `projections_robustness.csv`, `projections_validation.csv` | about 25 min |
+| 5. Figures and tables | open `code/05_results.ipynb`, click Run All | three figures in `figures/`, five LaTeX tables in `tables/` | about 10 s |
+
 Later stages are added as they are built.
 
 ## Data
@@ -28,3 +31,5 @@ https://opendata.swiss/en/dataset/echtzeitdaten-am-abstimmungstag-zu-eidgenoessi
 One JSON file per voting day since 14 June 1981, with past results matched to today's municipalities. The processed table is in this repository. The raw files are not (too large), but `code/01_get_data.py` downloads them again.
 
 Terms of use (opendata.swiss): open use; commercial use requires the FSO's permission. This is non-commercial coursework, and the source is cited above.
+
+

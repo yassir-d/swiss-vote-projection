@@ -31,7 +31,7 @@ def vote_matrix(votes, municipalities):
 
 def pca_scores(matrix, n_components):
     """Fit a PCA on the matrix. Return each municipality's scores and the PCA."""
-    pca = PCA(n_components=n_components)
+    pca = PCA(n_components=n_components, svd_solver="full")  # exact, same result every run
     scores = pca.fit_transform(matrix)
     names = [f"PC{i + 1}"for i in range(pca.n_components_)]
     return pd.DataFrame(scores, index=matrix.index, columns=names), pca
