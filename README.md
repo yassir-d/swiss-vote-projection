@@ -20,7 +20,6 @@ From the project folder:
 | 4. Projections | open `code/04_projection.ipynb`, click Run All | `data/processed/projection.csv`, `projections_robustness.csv`, `projections_validation.csv` | about 25 min |
 | 5. Figures and tables | open `code/05_results.ipynb`, click Run All | three figures in `figures/`, five LaTeX tables in `tables/` | about 10 s |
 
-Later stages are added as they are built.
 
 ## Data
 
