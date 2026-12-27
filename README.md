@@ -4,6 +4,13 @@ Ali Yassir Dhina · Advanced Data Analytics, HEC Lausanne, autumn 2026
 
 On a federal voting Sunday, small municipalities finish counting first. This project tests how accurately the national result can be projected from them, using past votes to learn which municipalities vote alike.
 
+## Paper and recording
+
+- Paper: [PDF](Advanced_Data_analytics_Swiss_votes_Ali_Yassir_Dhina.pdf)
+- Recording (16 minutes): [video](Project_presentation_Ali_Yassir_Dhina.mp4)
+
+Running times were measured on a laptop (M4 Pro).
+
 ## Install
 
     pip install -r requirements.txt
