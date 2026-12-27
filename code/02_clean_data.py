@@ -7,7 +7,7 @@ Makes  data/processed/votes_clean.csv.gz            one row per proposal and mun
 
 Run from the project folder:   python code/02_clean_data.py      (a few seconds)
 
-Origin (course requirement 6.6): written by Claude (Anthropic), which was asked
+Origin (course requirement 6.6): written with the help of Claude (Anthropic), which was asked
 for "a script that cleans the vote table, logs what each step removes and adds
 the yes-shares the next stages need".
 """

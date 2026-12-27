@@ -14,7 +14,7 @@ Run from the project folder:   python code/01_get_data.py
 Running time: about 5 minutes the first time. Files already downloaded are
 skipped, so a second run takes seconds.
 
-Origin (course requirement 6.6): written by Claude (Anthropic), which was asked
+Origin (course requirement 6.6): written with the help of Claude (Anthropic), which was asked
 for "a script that downloads every FSO federal-vote file listed on
 opendata.swiss and turns it into one table of municipal results".
 """
